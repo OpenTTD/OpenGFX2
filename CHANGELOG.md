@@ -1,5 +1,40 @@
 # OpenGFX2 Changelog
 
+## v0.9
+Base set:
+* Support for new OpenTTD features
+    * Coast and water rock overlays (#263)
+* Graphics improvements
+    * Refined tree trunks (#193)
+* Translation
+    * Numerous translations via eints
+* Minor fixes
+    * Remove (defunct) settings newgrf
+    * Missing cabs on toyland lorries (#239)
+    * Toyland house mixup (#245)
+    * Add toyland-specific town level crossing (#250)
+    * Use specific cursor for ship depot building
+    * More robust sprite font rendering
+    * Tram catenary errors (#252)
+    * Encode minimum compatible version correctly (#262)
+    * Alignment of water, road and air depots (#229)
+    * Tropical plantation ground tile alignments (#269)
+
+High Def base set:
+* Graphics improvements
+    * More 4x zoom temperate town buildings
+    * Add 4x zoom factory and coal mine
+    * Add 4x zoom train wagons
+    * Add 4x zoom 1st generation lorries
+* Minor fixes
+    * Grass shading for arctic snow transition (#224)
+    * Stray almost blue pixels in tropical foundations (#244)
+    * Half-tile foundations alignments (#243)
+
+NewGRfs
+* OpenGFX2+ Trams
+    * Add bell sound effect (#248)
+
 ## v0.8.1
 Base sets:
 * Fix internal baseset version (#223)
