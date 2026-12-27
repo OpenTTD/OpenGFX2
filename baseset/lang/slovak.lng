@@ -1,0 +1,142 @@
+##grflangid 0x16
+##plural 10
+##gender s z m
+##case g
+STR_GENERAL_DESC                      :Základný súbor grafiky OpenGFX2 pre OpenTTD. Voľne dostupný podľa podmienok licencie GNU General Public License verzia 2. [OpenGFX2Base]
+
+STR_GRF_NAME                          :OpenGFX2Base
+STR_GRF_DESCRIPTION                   :{ORANGE}Základná grafická sada OpenGFX2{BLACK}{}Autor: Zephyris, nadväzujúci na prácu tímu OpenGFX{}{BLACK}Licencia: {SILVER}GPL v2+{}{BLACK}Webová stránka: {SILVER}https://github.com/OpenTTD/OpenGFX2
+STR_GRF_URL                           :https://github.com/OpenTTD/OpenGFX2
+
+STR_OBG_DESCRIPTION_CLASSIC           :Základná sada grafiky v štýle pixel art pre OpenTTD – OpenGFX2, klasický variant (normálne priblíženie, 8 bpp). Voľne dostupná podľa podmienok licencie GNU General Public License verzie 2 alebo novšej. [{STRING}]
+STR_OBG_DESCRIPTION_HIGHDEF           :Základná sada grafiky v štýle pixel art pre OpenTTD (OpenGFX2), variant vo vysokom rozlíšení (extra priblíženie, 32 bpp). Voľne dostupná podľa podmienok licencie GNU General Public License verzie 2 alebo novšej. [{STRING}]
+
+STR_WARN_SETTINGSGRF_BASESETPARAM     :Parametre základnej sady.
+STR_WARN_SETTINGSGRF_HARDCODED        :Pevne zakódované parametre.
+
+STR_PARAM_CURSOR_NAME                 :Kurzor myši
+STR_PARAM_CURSOR_DESC                 :Štýl a farba kurzora/ukazovateľa myši.
+STR_PARAM_CURSOR_VALUE_DEFAULT        :Klasický štýl, žltá (predvolené)
+STR_PARAM_CURSOR_VALUE_CLASSIC_GRAY   :Klasický štýl, sivá
+STR_PARAM_CURSOR_VALUE_OPENGFX_YELLOW :Štýl OpenGFX, žltá
+STR_PARAM_CURSOR_VALUE_WIN_WHITE      :V štýle Windows, biela
+
+STR_PARAM_GRIDLINE_NAME               :Mriežka terénu
+STR_PARAM_GRIDLINE_DESC               :Zobraziť alebo nezobraziť čiary mriežky na okrajoch políčok terénu a vody.
+STR_PARAM_GRIDLINE_VALUE_DEFAULT      :Iba čiary mriežky na zemi (Predvolené)
+STR_PARAM_GRIDLINE_VALUE_NOGRIDLINE   :Žiadne mriežky
+STR_PARAM_GRIDLINE_VALUE_WATERGRID    :Mriežky na zemi a na vode
+
+STR_PARAM_LOGO_NAME                   :Štýl loga
+STR_PARAM_LOGO_DESC                   :Štýl loga OpenTTD na úvodnej obrazovke.
+STR_PARAM_LOGO_VALUE_DEFAULT          :Predvolený
+STR_PARAM_LOGO_VALUE_UNDERGROUND      :Underground
+STR_PARAM_LOGO_VALUE_CABRIOLET        :Streamliner
+
+STR_PARAM_VALUE_TEMPERATE             :Mierne pásmo
+STR_PARAM_VALUE_ARCTIC                :Arktický
+STR_PARAM_VALUE_TROPICAL              :Tropické pásmo
+STR_PARAM_VALUE_TOYLAND               :Krajina hračiek
+
+STR_PARAM_VALUE_TEMPERATE_DEFAULT     :Mierne pásmo (Predvolené)
+STR_PARAM_VALUE_ARCTIC_DEFAULT        :Arktický (predvolený)
+STR_PARAM_VALUE_TROPICAL_DEFAULT      :Tropické pásmo (Predvolené)
+STR_PARAM_VALUE_TOYLAND_DEFAULT       :Krajina hračiek (Predvolený)
+
+STR_PARAM_VALUE_TEMPERATE_ALTERNATE   :Mierne pásmo (Alternatívny štýl)
+STR_PARAM_VALUE_ARCTIC_ALTERNATE      :Arktický (alternatívny štýl)
+STR_PARAM_VALUE_TROPICAL_ALTERNATE    :Tropické pásmo (Alternatívny štýl)
+STR_PARAM_VALUE_TOYLAND_ALTERNATE     :Krajina hračiek (Alternatívny štýl)
+
+STR_PARAM_FOUNDATIONS_TEMPERATE_NAME  :Základy v miernom pásme
+STR_PARAM_FOUNDATIONS_TEMPERATE_DESC  :Typ základov na použitie v miernom podnebí.
+STR_PARAM_FOUNDATIONS_ARCTIC_NAME     :Arktické základy
+STR_PARAM_FOUNDATIONS_ARCTIC_DESC     :Typ základov na použitie v arktickom podnebí.
+STR_PARAM_FOUNDATIONS_TROPICAL_NAME   :Tropické základy
+STR_PARAM_FOUNDATIONS_TROPICAL_DESC   :Typ základov vhodný do tropického podnebia.
+STR_PARAM_FOUNDATIONS_TOYLAND_NAME    :Základy krajiny hračiek
+STR_PARAM_FOUNDATIONS_TOYLAND_DESC    :Typ základov vhodný do krajiny hračiek.
+
+STR_PARAM_GRASS_TEMPERATE_NAME        :Tráva mierneho podnebia
+STR_PARAM_GRASS_TEMPERATE_DESC        :Štýl trávy použitý v miernom podnebí.
+STR_PARAM_GRASS_ARCTIC_NAME           :Tráva arktického podnebia
+STR_PARAM_GRASS_ARCTIC_DESC           :Štýl trávy použitý v arktickom podnebí.
+STR_PARAM_GRASS_TROPICAL_NAME         :Tráva tropického podnebia
+STR_PARAM_GRASS_TROPICAL_DESC         :Štýl trávy použitý v tropickom podnebí.
+STR_PARAM_GRASS_TOYLAND_NAME          :Tráva krajiny hračiek
+STR_PARAM_GRASS_TOYLAND_DESC          :Štýl trávy použitý v krajine hračiek.
+
+STR_PARAM_TREES_TEMPERATE_NAME        :Stromy mierneho podnebia
+STR_PARAM_TREES_TEMPERATE_DESC        :Štýl stromov vhodných pre mierne podnebie.
+STR_PARAM_TREES_ARCTIC_NAME           :Stromy arktického podnebia
+STR_PARAM_TREES_ARCTIC_DESC           :Štýl stromov vhodných do arktického podnebia.
+STR_PARAM_TREES_TROPICAL_NAME         :Stromy tropického podnebia
+STR_PARAM_TREES_TROPICAL_DESC         :Štýl stromov vhodný do tropického podnebia (nenahrádza palmy ani kaktusy).
+STR_PARAM_TREES_TOYLAND_NAME          :Stromy krajiny hračiek
+STR_PARAM_TREES_TOYLAND_DESC          :Štýl stromov vhodných do krajiny hračiek.
+
+STR_GRF_LANDSCAPE_NAME                :OpenGFX2+ Krajina
+STR_GRF_LANDSCAPE_DESCRIPTION         :{ORANGE}OpenGFX+ Krajina. Krajiny v štýle OpenGFX2.{BLACK}{}Autor: Zephyris; vychádza z práce tímu OpenGFX{}{BLACK}Licencia: {SILVER}GPL v2+{}{BLACK}Webová stránka: {SILVER}https://github.com/OpenTTD/OpenGFX2
+
+STR_GRF_TREES_NAME                    :OpenGFX2+ Stromy
+STR_GRF_TREES_DESCRIPTION             :{ORANGE}OpenGFX+ Stromy. Stromy v štýle OpenGFX2.{BLACK}{}Autor: Zephyris; dielo nadväzuje na prácu tímu OpenGFX{}{BLACK}Licencia: {SILVER}GPL v2+{}{BLACK}Webová stránka: {SILVER}https://github.com/OpenTTD/OpenGFX2
+
+STR_GRF_OBJECTS_NAME                  :OpenGFX2+ Objekty
+STR_GRF_OBJECTS_DESCRIPTION           :{ORANGE}Objekty OpenGFX2+. Objekty v štýle OpenGFX2.{BLACK}{}Autor: Zephyris; dielo nadväzuje na prácu tímu OpenGFX{}{BLACK}Licencia: {SILVER}GPL v2+{}{BLACK}Webová stránka: {SILVER}https://github.com/OpenTTD/OpenGFX2
+
+STR_CLASS_ROCK.g                      :Skál
+STR_CLASS_ROCK                        :Skaly
+STR_OBJECT_ROCKS                      :Sivé skaly
+STR_OBJECT_ROCKS_BLACK                :Čierne skaly
+STR_OBJECT_ROCKS_DARKGRAY             :Tmavosivé skaly
+STR_OBJECT_ROCKS_BROWN1               :Červeno-hnedé skaly
+STR_OBJECT_ROCKS_BROWN2               :Hnedé skaly
+STR_OBJECT_ROCKS_YELLOW               :Žlté skaly
+STR_OBJECT_ROCKS_BUY                  :Políčko skalnatého terénu. Možno ho umiestniť na pevninu, pobrežie alebo more. Zohľadňuje sklon a sneh.
+
+STR_CLASS_FLD_.g                      :Polí
+STR_CLASS_FLD_                        :Polia
+STR_OBJECT_FIELD                      :Pole
+STR_OBJECT_FIELD_BUY                  :Dielik terénu poľa. Zohľadňuje sklon a sneh; okolo plôch rovnakého typu poľa sa automaticky vytvárajú ploty alebo živé ploty.
+STR_OBJECT_COMPANY_BARE               :Holá zem
+STR_OBJECT_COMPANY_PART1              :Nízka tráva
+STR_OBJECT_COMPANY_PART2              :Viac trávy
+STR_OBJECT_COMPANY_GRASS              :Tráva
+STR_OBJECT_COMPANY_BUY                :Oplotené políčko terénu. Prispôsobuje sa sklonu svahu aj snehu; okolo plôch s rovnakým typom políčok sa automaticky tvoria ploty vo farbe spoločnosti.
+
+STR_CLASS_FRST.g                      :Lesov
+STR_CLASS_FRST                        :Lesy
+STR_OBJECT_FOREST                     :Les
+STR_OBJECT_FOREST_BUY                 :Políčko lesného terénu. Zohľadňuje svahovitosť a prítomnosť snehu; obsahuje automatické oplotenie alebo živé ploty okolo plôch rovnakého typu.
+
+STR_CLASS_BLDG.g                      :Budov
+STR_CLASS_BLDG                        :Budovy
+STR_OBJECT_LIGHTHOUSE                 :Maják
+STR_OBJECT_TRANSMITTER                :Vysielač
+STR_OBJECT_SUBSTATION                 :Rozvodňa
+STR_OBJECT_GASOMETER                  :Plynomer
+
+STR_GRF_STATIONS_NAME                 :{ORANGE}OpenGFX+ Stanice a smerové body
+STR_GRF_STATIONS_DESCRIPTION          :{ORANGE}OpenGFX+ Stanice a smerové body. Železničné stanice a smerové body v štýle OpenGFX2.{BLACK}{}Autor: Zephyris; vychádza z práce tímu OpenGFX{}{BLACK}Licencia: {SILVER}GPL v2+{}{BLACK}Webová stránka: {SILVER}https://github.com/OpenTTD/OpenGFX2
+
+STR_WAYP_CLASS.g                      :Smerových bodov
+STR_WAYP_CLASS                        :Smerové body
+STR_WAYP_RAIL.g                       :Železničného smerového bodu
+STR_WAYP_RAIL                         :Železničný smerový bod
+STR_WAYP_MONORAIL.g                   :Jednokoľajnicovej železnice
+STR_WAYP_MONORAIL                     :Jednokoľajnicová železnica
+STR_WAYP_MAGLEV.g                     :Maglev smerových bodov
+STR_WAYP_MAGLEV                       :Maglev smerové body
+
+STR_GRF_TRAMS_NAME                    :{ORANGE}OpenGFX+ Električky
+STR_GRF_TRAMS_DESCRIPTION             :{ORANGE}OpenGFX+ Električky. Električky v štýle OpenGFX2.{BLACK}{}Autor: Zephyris, nadväzujúci na prácu tímu OpenGFX{}{BLACK}Licencia: {SILVER}GPL v2+{}{BLACK}Webová stránka: {SILVER}https://github.com/OpenTTD/OpenGFX2
+
+STR_TRAM_NAME_GEN1                    :Električka Broom Mk1
+STR_TRAM_NAME_GEN2                    :Električka Manley-Morel 'T'
+STR_TRAM_NAME_GEN3                    :Električka Broom D1
+STR_TRAM_NAME_GEN4                    :Električka Broom Deluxe
+
+STR_TRAM_NAME_GEN1_TOYL               :Električka Ploddyphut
+STR_TRAM_NAME_GEN2_TOYL               :Električka Powernaught
+STR_TRAM_NAME_GEN3_TOYL               :Električka Mightymover
+STR_TRAM_NAME_GEN4_TOYL               :Električka Wizzowow
